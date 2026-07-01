@@ -1,0 +1,67 @@
+# Redrob Hackathon — Submission Metadata Template
+
+# ============================================================================
+# Team identity
+# ============================================================================
+team_name: "YOUR_NAME_OR_TEAM_NAME"  # Aap apna khud ka naam bhi daal sakte hain yahan
+
+primary_contact:
+  name: "YOUR_FULL_NAME"
+  email: "YOUR_EMAIL@example.com"
+  phone: "+91-XXXXXXXXXX"
+
+team_members:
+  - name: "YOUR_FULL_NAME"
+    email: "YOUR_EMAIL@example.com"
+    role: "Solo Participant / ML Engineer"
+
+# ============================================================================
+# Code and reproducibility
+# ============================================================================
+github_repo: "https://github.com/YOUR_USERNAME/YOUR_REPO_NAME"
+
+sandbox_link: "https://github.com/YOUR_USERNAME/YOUR_REPO_NAME" # (Optional: agar HuggingFace pe nahi dala toh yahi daal dein)
+
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv"
+
+# ============================================================================
+# Compute environment
+# ============================================================================
+compute:
+  platform: "Local Windows Machine"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.11"
+  os: "Windows"
+  uses_gpu_for_inference: false                 # As per rules
+  has_network_during_ranking: false             # As per rules
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+# ============================================================================
+# AI tools declaration
+# ============================================================================
+ai_tools_used:
+  - "Gemini"
+  
+ai_usage_summary: |
+  Used Gemini for code architecture discussion, optimizing TF-IDF text building logic, and formatting output. No candidate data was fed to any LLM.
+
+# ============================================================================
+# Approach summary
+# ============================================================================
+methodology_summary: |
+  A highly optimized 3-layer architecture for 5-minute CPU execution constraints. 
+  1) Honeypot Filter: Penalizes impossible timelines and 0-month expert skills. 
+  2) TF-IDF Semantic Match: Generates weighted text vectors from profiles, heavily weighting job titles and deep skills to match JD requirements via scikit-learn cosine similarity. 
+  3) Behavioral Intelligence: Scores candidates on all 23 redrob_signals (interview completion rate, response rate, GitHub score, notice period) and penalizes "title-chasers" or purely service-firm profiles. Output logic generates honest reasoning strings capturing both highlights and concerns.
+
+# ============================================================================
+# Declarations
+# ============================================================================
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true
